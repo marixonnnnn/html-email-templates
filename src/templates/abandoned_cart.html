@@ -1,0 +1,19 @@
+subject: Your cart is still here
+preheader: We saved your picks. Come back when you are ready.
+reason: You started a checkout with Harbour & Pine.
+link_label: Stop cart reminders
+link_url: {{unsubscribe_url}}
+---
+<tr><td align="center" class="pad" style="padding:36px 48px 24px;">
+  <h1 class="h1 ink" style="margin:0 0 14px; font-family:Georgia,'Times New Roman',serif; font-size:30px; line-height:38px; font-weight:normal; color:#22302a;">Still thinking it over, {{first_name|friend}}?</h1>
+  <p class="muted" style="margin:0 0 24px; font-family:Arial,sans-serif; font-size:16px; line-height:25px; color:#5f645e;">No rush. We have kept your cart so you can pick up where you left off.</p>
+</td></tr>
+<tr><td class="pad" style="padding:0 40px 28px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+  {{#each cart_items}}{{> line_item}}{{/each}}
+  </table>
+</td></tr>
+<tr><td align="center" class="pad" style="padding:0 40px 16px;">
+  {{> button label="Return to your cart" url="{{cart_url}}"}}
+</td></tr>
+<tr><td align="center" class="pad muted" style="padding:0 40px 40px; font-family:Arial,sans-serif; font-size:13px; line-height:20px; color:#6d726c;">Items are not reserved and can sell out.</td></tr>

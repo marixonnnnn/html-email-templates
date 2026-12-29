@@ -1,0 +1,34 @@
+Subject: Order HP-1042 is confirmed
+
+HARBOUR & PINE (https://example.com/shop)
+HOMEWARES
+
+Thanks for your order, Alex
+
+Order HP-1042, placed 12 June. We will email you again when it ships.
+
+View your order (https://example.com/orders/HP-1042)
+
+Tide vase
+Qty 1 $48.00
+
+Pine mug
+Qty 2 $48.00
+
+Subtotal $96.00
+
+Shipping $10.00
+
+Total $106.00
+
+Delivering to
+
+Alex Sample
+4 Placeholder Lane
+Sampletown 0000
+
+This is a receipt for an order placed at Harbour & Pine.
+
+Harbour & Pine, 12 Example Street, Sampletown
+
+Help with this order (https://example.com/help) | hello@example.com

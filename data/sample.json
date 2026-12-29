@@ -1,0 +1,25 @@
+{
+  "first_name": "Alex",
+  "full_name": "Alex Sample",
+  "address_line": "4 Placeholder Lane",
+  "city": "Sampletown 0000",
+  "shop_url": "https://example.com/shop",
+  "help_url": "https://example.com/help",
+  "order_url": "https://example.com/orders/HP-1042",
+  "cart_url": "https://example.com/cart?id=demo&src=email",
+  "unsubscribe_url": "https://example.com/unsubscribe",
+  "order_number": "HP-1042",
+  "order_date": "12 June",
+  "items": [
+    {"name": "Tide vase", "qty": 1, "price": "$48.00", "image": "vase.png"},
+    {"name": "Pine mug", "qty": 2, "price": "$48.00", "image": "mug.png"}
+  ],
+  "subtotal": "$96.00",
+  "shipping": "$10.00",
+  "total": "$106.00",
+  "cart_items": [
+    {"name": "Dusk candle", "qty": 1, "price": "$32.00", "image": "candle.png"},
+    {"name": "Pine mug", "qty": 1, "price": "$24.00", "image": "mug.png"}
+  ],
+  "welcome_code": "WELCOME10"
+}

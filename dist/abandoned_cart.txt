@@ -1,0 +1,24 @@
+Subject: Your cart is still here
+
+HARBOUR & PINE (https://example.com/shop)
+HOMEWARES
+
+Still thinking it over, Alex?
+
+No rush. We have kept your cart so you can pick up where you left off.
+
+Dusk candle
+Qty 1 $32.00
+
+Pine mug
+Qty 1 $24.00
+
+Return to your cart (https://example.com/cart?id=demo&src=email)
+
+Items are not reserved and can sell out.
+
+You started a checkout with Harbour & Pine.
+
+Harbour & Pine, 12 Example Street, Sampletown
+
+Stop cart reminders (https://example.com/unsubscribe) | hello@example.com

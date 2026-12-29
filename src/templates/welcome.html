@@ -1,0 +1,23 @@
+subject: Welcome to Harbour & Pine
+preheader: Here is 10% off your first order, and a little about us.
+reason: You created a Harbour & Pine account.
+link_label: Unsubscribe
+link_url: {{unsubscribe_url}}
+---
+{{> hero image="hero-welcome.png" alt="Homewares arranged on a sage green shelf"}}
+<tr><td align="center" class="pad" style="padding:36px 48px 28px;">
+  <h1 class="h1 ink" style="margin:0 0 14px; font-family:Georgia,'Times New Roman',serif; font-size:30px; line-height:38px; font-weight:normal; color:#22302a;">Welcome, {{first_name|friend}}</h1>
+  <p class="muted" style="margin:0 0 24px; font-family:Arial,sans-serif; font-size:16px; line-height:25px; color:#5f645e;">We make a small range of homewares meant to be used every day. To say hello, here is 10% off your first order.</p>
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto 24px;"><tr>
+  <td class="panel ink rule" align="center" style="padding:14px 32px; background-color:#f6f3ee; border:2px dashed #b8b0a1; font-family:'Courier New',monospace; font-size:22px; font-weight:bold; letter-spacing:3px; color:#22302a;">{{welcome_code|WELCOME10}}</td>
+  </tr></table>
+  {{> button label="Start browsing" url="{{shop_url}}"}}
+</td></tr>
+<tr><td class="pad rule" style="padding:28px 48px 16px; border-top:1px solid #e6e1d8;">
+  <h2 class="ink" style="margin:0 0 6px; font-family:Georgia,'Times New Roman',serif; font-size:21px; line-height:28px; font-weight:normal; color:#22302a;">Made to last</h2>
+  <p class="muted" style="margin:0 0 24px; font-family:Arial,sans-serif; font-size:16px; line-height:25px; color:#5f645e;">Stoneware, linen and timber chosen to age well.</p>
+  <h2 class="ink" style="margin:0 0 6px; font-family:Georgia,'Times New Roman',serif; font-size:21px; line-height:28px; font-weight:normal; color:#22302a;">Packed with care</h2>
+  <p class="muted" style="margin:0 0 24px; font-family:Arial,sans-serif; font-size:16px; line-height:25px; color:#5f645e;">Recyclable packaging with no loose filler.</p>
+  <h2 class="ink" style="margin:0 0 6px; font-family:Georgia,'Times New Roman',serif; font-size:21px; line-height:28px; font-weight:normal; color:#22302a;">Easy returns</h2>
+  <p class="muted" style="margin:0 0 24px; font-family:Arial,sans-serif; font-size:16px; line-height:25px; color:#5f645e;">Changed your mind? Send it back within 30 days.</p>
+</td></tr>
